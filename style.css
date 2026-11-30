@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #07111f;
+  --panel: #101e30;
+  --green: #28e08a;
+  --text: #eaf2ff;
+  --muted: #a8b7ca;
+  --border: #24364d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 7%;
+  background: #0b1727;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  color: var(--green);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--green);
+}
+
+.hero {
+  padding: 75px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background:
+    radial-gradient(circle at 85% 30%, #163a3b 0, transparent 35%),
+    #07111f;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tag {
+  color: var(--green);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 55px);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+.hero h1 span {
+  color: var(--green);
+}
+
+.hero p {
+  color: var(--muted);
+  margin-bottom: 25px;
+  max-width: 500px;
+}
+
+.shield {
+  font-size: 130px;
+  filter: drop-shadow(0 0 30px #28e08a44);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: #07111f;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 5px 4px 5px 0;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.section {
+  padding: 55px 7%;
+}
+
+.section h2 {
+  font-size: 30px;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--muted);
+  margin: 8px 0 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: var(--panel);
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: var(--green);
+  transform: translateY(-4px);
+}
+
+.emoji {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: var(--green);
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.safety {
+  background: #0b1727;
+}
+
+.tips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+}
+
+.tip {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  color: var(--text);
+}
+
+.quiz-box {
+  max-width: 650px;
+  margin: auto;
+  background: var(--panel);
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+}
+
+#question {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #17283d;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 13px;
+  border-radius: 8px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.option:hover {
+  border-color: var(--green);
+}
+
+.option.selected {
+  background: #164d3b;
+  border-color: var(--green);
+}
+
+.option:disabled {
+  cursor: default;
+  opacity: 0.9;
+}
+
+#quiz-result {
+  color: var(--green);
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.checklist .tips label {
+  background: var(--panel);
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.checklist input {
+  accent-color: var(--green);
+  margin-right: 8px;
+}
+
+
+  }
+
+  .section {
+    padding: 40px 5%;
+  }
+
+  .section h2 {
+    font-size: 25px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+[hidden] {
+  display: none !important;
+}
